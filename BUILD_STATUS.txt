@@ -1,0 +1,19 @@
+FlaronShop 1.0.0 - Build status
+
+Included: complete Maven source project, resources, default shop data (7 categories / 81 products), admin UI, shop UI, Vault economy integration, and GitHub Actions workflow.
+
+Checks performed in the preparation environment:
+- pom.xml parsed as valid XML.
+- All YAML resource files parsed successfully.
+- Confirmed 7 category files and 81 product entries.
+- Checked category/product slot uniqueness in the default data.
+- Java source compiled against lightweight local API stubs to check syntax and internal class references.
+
+Not performed:
+- A real Maven build against the downloaded Spigot and Vault API artifacts. Maven is not installed in the preparation environment.
+- Runtime testing on a live Minecraft server.
+- Full testing across every Minecraft version, including 1.8.8 through 26.3.
+- Folia testing.
+
+Before using on a live server, run: mvn clean package
+Then install target/FlaronShop-1.0.0.jar with Vault and a compatible economy provider.
