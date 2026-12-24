@@ -1,0 +1,14 @@
+settings:
+  language: ENGLISH
+  shop-title: "&8Default Shop"
+  category-rows: 6
+  selling:
+    enabled: true
+  product-rows: 6
+  transaction-title-buy: "&8Confirm Purchase"
+  transaction-title-sell: "&8Confirm Sale"
+  sounds:
+    enabled: true
+  performance:
+    update-interval: 20
+  debug: false

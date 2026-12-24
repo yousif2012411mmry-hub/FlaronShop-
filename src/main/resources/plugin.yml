@@ -1,0 +1,22 @@
+name: FlaronShop
+version: 1.0.0
+main: com.flaron.shop.FlaronShop
+author: Flaron Development
+description: Advanced configurable GUI shop
+softdepend: [Vault]
+commands:
+  shop:
+    description: Open the shop
+    usage: /shop
+    permission: flaronshop.use
+  shopadmin:
+    description: Manage FlaronShop
+    usage: /shopadmin <edit|reload|save>
+    permission: flaronshop.admin
+permissions:
+  flaronshop.use:
+    description: Allows using the shop
+    default: true
+  flaronshop.admin:
+    description: Allows managing the shop
+    default: op
