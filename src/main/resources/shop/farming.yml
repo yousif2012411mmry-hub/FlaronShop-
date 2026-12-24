@@ -1,0 +1,199 @@
+category:
+  id: farming
+  name: "Farming Shop"
+  icon: WHEAT
+  slot: 14
+  rows: 6
+  enabled: true
+
+items:
+  wheat:
+    name: "Wheat"
+    material: WHEAT
+    amount: 1
+    buy-price: 50
+    sell-price: 3
+    slot: 0
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  cactus:
+    name: "Cactus"
+    material: CACTUS
+    amount: 1
+    buy-price: 30
+    sell-price: 3
+    slot: 1
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  melon_slice:
+    name: "Melon Slice"
+    material: MELON_SLICE
+    amount: 1
+    buy-price: 10
+    sell-price: 1
+    slot: 2
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  sugar_cane:
+    name: "Sugar Cane"
+    material: SUGAR_CANE
+    amount: 1
+    buy-price: 60
+    sell-price: 30
+    slot: 3
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  beetroot:
+    name: "Beetroot"
+    material: BEETROOT
+    amount: 1
+    buy-price: 20
+    sell-price: 3
+    slot: 4
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  glow_berries:
+    name: "Glow Berries"
+    material: GLOW_BERRIES
+    amount: 1
+    buy-price: 20
+    sell-price: 2
+    slot: 5
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  potato:
+    name: "Potato"
+    material: POTATO
+    amount: 1
+    buy-price: 20
+    sell-price: 8
+    slot: 6
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  carrot:
+    name: "Carrot"
+    material: CARROT
+    amount: 1
+    buy-price: 10
+    sell-price: 5
+    slot: 7
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  pumpkin:
+    name: "Pumpkin"
+    material: PUMPKIN
+    amount: 1
+    buy-price: 50
+    sell-price: 5
+    slot: 8
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  bamboo:
+    name: "Bamboo"
+    material: BAMBOO
+    amount: 1
+    buy-price: 30
+    sell-price: 8
+    slot: 9
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  sweet_berries:
+    name: "Sweet Berries"
+    material: SWEET_BERRIES
+    amount: 1
+    buy-price: 180
+    sell-price: 8
+    slot: 10
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  tropical_fish:
+    name: "Tropical Fish"
+    material: TROPICAL_FISH
+    amount: 1
+    buy-price: -1
+    sell-price: 8
+    slot: 11
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  kelp:
+    name: "Kelp"
+    material: KELP
+    amount: 1
+    buy-price: -1
+    sell-price: 2
+    slot: 12
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  gold_nugget:
+    name: "Gold Nugget"
+    material: GOLD_NUGGET
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 13
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  pumpkin_seeds:
+    name: "Pumpkin Seeds"
+    material: PUMPKIN_SEEDS
+    amount: 1
+    buy-price: 30
+    sell-price: 2
+    slot: 14
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  melon_seeds:
+    name: "Melon Seeds"
+    material: MELON_SEEDS
+    amount: 1
+    buy-price: 30
+    sell-price: 2
+    slot: 15
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  wheat_seeds:
+    name: "Wheat Seeds"
+    material: WHEAT_SEEDS
+    amount: 1
+    buy-price: 30
+    sell-price: 2
+    slot: 16
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  beetroot_seeds:
+    name: "Beetroot Seeds"
+    material: BEETROOT_SEEDS
+    amount: 1
+    buy-price: 30
+    sell-price: 2
+    slot: 17
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  cocoa_beans:
+    name: "Cocoa Beans"
+    material: COCOA_BEANS
+    amount: 1
+    buy-price: 30
+    sell-price: 2
+    slot: 18
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true

@@ -1,0 +1,75 @@
+category:
+  id: spawners
+  name: "Spawners Shop"
+  icon: SPAWNER
+  slot: 13
+  rows: 6
+  enabled: true
+
+items:
+  pig:
+    name: "Pig Spawner"
+    material: SPAWNER
+    amount: 1
+    buy-price: 30000
+    sell-price: -1
+    slot: 0
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+    spawner-type: PIG
+  cow:
+    name: "Cow Spawner"
+    material: SPAWNER
+    amount: 1
+    buy-price: 50000
+    sell-price: -1
+    slot: 1
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+    spawner-type: COW
+  zombie:
+    name: "Zombie Spawner"
+    material: SPAWNER
+    amount: 1
+    buy-price: 80000
+    sell-price: -1
+    slot: 2
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+    spawner-type: ZOMBIE
+  skeleton:
+    name: "Skeleton Spawner"
+    material: SPAWNER
+    amount: 1
+    buy-price: 100000
+    sell-price: -1
+    slot: 3
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+    spawner-type: SKELETON
+  blaze:
+    name: "Blaze Spawner"
+    material: SPAWNER
+    amount: 1
+    buy-price: 350000
+    sell-price: -1
+    slot: 4
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+    spawner-type: BLAZE
+  iron_golem:
+    name: "Iron Golem Spawner"
+    material: SPAWNER
+    amount: 1
+    buy-price: 1250000
+    sell-price: -1
+    slot: 5
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+    spawner-type: IRON_GOLEM

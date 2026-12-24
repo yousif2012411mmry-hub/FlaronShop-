@@ -1,0 +1,189 @@
+category:
+  id: mobdrops
+  name: "Mob Drops Shop"
+  icon: BONE
+  slot: 15
+  rows: 6
+  enabled: true
+
+items:
+  bone:
+    name: "Bone"
+    material: BONE
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 0
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  arrow:
+    name: "Arrow"
+    material: ARROW
+    amount: 1
+    buy-price: 25
+    sell-price: 1
+    slot: 1
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  rotten_flesh:
+    name: "Rotten Flesh"
+    material: ROTTEN_FLESH
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 2
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  spider_eye:
+    name: "Spider Eye"
+    material: SPIDER_EYE
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 3
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  string:
+    name: "String"
+    material: STRING
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 4
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  gunpowder:
+    name: "Gunpowder"
+    material: GUNPOWDER
+    amount: 1
+    buy-price: 4
+    sell-price: 2
+    slot: 5
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  sugar:
+    name: "Sugar"
+    material: SUGAR
+    amount: 1
+    buy-price: -1
+    sell-price: 6
+    slot: 6
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  slime_ball:
+    name: "Slime Ball"
+    material: SLIME_BALL
+    amount: 1
+    buy-price: 20
+    sell-price: 1
+    slot: 7
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  blaze_rod:
+    name: "Blaze Rod"
+    material: BLAZE_ROD
+    amount: 1
+    buy-price: 20
+    sell-price: 3
+    slot: 8
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  magma_cream:
+    name: "Magma Cream"
+    material: MAGMA_CREAM
+    amount: 1
+    buy-price: 20
+    sell-price: 3
+    slot: 9
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  poppy:
+    name: "Poppy"
+    material: POPPY
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 10
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  ghast_tear:
+    name: "Ghast Tear"
+    material: GHAST_TEAR
+    amount: 1
+    buy-price: 20
+    sell-price: 8
+    slot: 11
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  phantom_membrane:
+    name: "Phantom Membrane"
+    material: PHANTOM_MEMBRANE
+    amount: 1
+    buy-price: 200
+    sell-price: 8
+    slot: 12
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  glow_ink_sac:
+    name: "Glow Ink Sac"
+    material: GLOW_INK_SAC
+    amount: 1
+    buy-price: 20
+    sell-price: 2
+    slot: 13
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  beef:
+    name: "Beef"
+    material: BEEF
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 14
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  porkchop:
+    name: "Porkchop"
+    material: PORKCHOP
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 15
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  leather:
+    name: "Leather"
+    material: LEATHER
+    amount: 1
+    buy-price: 3
+    sell-price: 1
+    slot: 16
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true
+  black_dye:
+    name: "Black Dye"
+    material: BLACK_DYE
+    amount: 1
+    buy-price: 25
+    sell-price: 1
+    slot: 17
+    buy-enabled: true
+    sell-enabled: true
+    enabled: true

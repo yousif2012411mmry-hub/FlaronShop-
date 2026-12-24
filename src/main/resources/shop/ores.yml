@@ -1,0 +1,119 @@
+category:
+  id: ores
+  name: "Ores Shop"
+  icon: DIAMOND
+  slot: 16
+  rows: 6
+  enabled: true
+
+items:
+  lapis_lazuli:
+    name: "Lapis Lazuli"
+    material: LAPIS_LAZULI
+    amount: 1
+    buy-price: -1
+    sell-price: 2
+    slot: 0
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  redstone:
+    name: "Redstone"
+    material: REDSTONE
+    amount: 1
+    buy-price: -1
+    sell-price: 3
+    slot: 1
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  iron_ingot:
+    name: "Iron Ingot"
+    material: IRON_INGOT
+    amount: 1
+    buy-price: -1
+    sell-price: 4
+    slot: 2
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  gold_ingot:
+    name: "Gold Ingot"
+    material: GOLD_INGOT
+    amount: 1
+    buy-price: -1
+    sell-price: 3.5
+    slot: 3
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  diamond:
+    name: "Diamond"
+    material: DIAMOND
+    amount: 1
+    buy-price: -1
+    sell-price: 35
+    slot: 4
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  emerald:
+    name: "Emerald"
+    material: EMERALD
+    amount: 1
+    buy-price: -1
+    sell-price: 30
+    slot: 5
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  netherite_ingot:
+    name: "Netherite Ingot"
+    material: NETHERITE_INGOT
+    amount: 1
+    buy-price: -1
+    sell-price: 250
+    slot: 6
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  copper_ingot:
+    name: "Copper Ingot"
+    material: COPPER_INGOT
+    amount: 1
+    buy-price: -1
+    sell-price: 3
+    slot: 7
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  coal:
+    name: "Coal"
+    material: COAL
+    amount: 1
+    buy-price: -1
+    sell-price: 3
+    slot: 8
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  quartz:
+    name: "Quartz"
+    material: QUARTZ
+    amount: 1
+    buy-price: -1
+    sell-price: 0.5
+    slot: 9
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true
+  amethyst_shard:
+    name: "Amethyst Shard"
+    material: AMETHYST_SHARD
+    amount: 1
+    buy-price: -1
+    sell-price: 1
+    slot: 10
+    buy-enabled: false
+    sell-enabled: true
+    enabled: true

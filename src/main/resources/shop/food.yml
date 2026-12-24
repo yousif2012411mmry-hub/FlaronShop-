@@ -1,0 +1,59 @@
+category:
+  id: food
+  name: "Food Shop"
+  icon: GOLDEN_APPLE
+  slot: 12
+  rows: 6
+  enabled: true
+
+items:
+  bread:
+    name: "Bread"
+    material: BREAD
+    amount: 16
+    buy-price: 350
+    sell-price: -1
+    slot: 0
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  cooked_chicken:
+    name: "Cooked Chicken"
+    material: COOKED_CHICKEN
+    amount: 16
+    buy-price: 500
+    sell-price: -1
+    slot: 1
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  cooked_beef:
+    name: "Cooked Beef"
+    material: COOKED_BEEF
+    amount: 16
+    buy-price: 800
+    sell-price: -1
+    slot: 2
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  golden_carrot:
+    name: "Golden Carrot"
+    material: GOLDEN_CARROT
+    amount: 16
+    buy-price: 2000
+    sell-price: -1
+    slot: 3
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  golden_apple:
+    name: "Golden Apple"
+    material: GOLDEN_APPLE
+    amount: 16
+    buy-price: 4000
+    sell-price: -1
+    slot: 4
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true

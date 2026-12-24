@@ -1,0 +1,109 @@
+category:
+  id: brewing
+  name: "Brewing Shop"
+  icon: BREWING_STAND
+  slot: 11
+  rows: 6
+  enabled: true
+
+items:
+  ghast_tear:
+    name: "Ghast Tear"
+    material: GHAST_TEAR
+    amount: 16
+    buy-price: 2000
+    sell-price: -1
+    slot: 0
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  nether_wart:
+    name: "Nether Wart"
+    material: NETHER_WART
+    amount: 16
+    buy-price: 1500
+    sell-price: -1
+    slot: 1
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  fermented_spider_eye:
+    name: "Fermented Spider Eye"
+    material: FERMENTED_SPIDER_EYE
+    amount: 16
+    buy-price: 500
+    sell-price: -1
+    slot: 2
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  spider_eye:
+    name: "Spider Eye"
+    material: SPIDER_EYE
+    amount: 16
+    buy-price: 450
+    sell-price: -1
+    slot: 3
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  magma_cream:
+    name: "Magma Cream"
+    material: MAGMA_CREAM
+    amount: 16
+    buy-price: 500
+    sell-price: -1
+    slot: 4
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  rabbit_foot:
+    name: "Rabbit Foot"
+    material: RABBIT_FOOT
+    amount: 16
+    buy-price: 1000
+    sell-price: -1
+    slot: 5
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  dragon_breath:
+    name: "Dragon Breath"
+    material: DRAGON_BREATH
+    amount: 1
+    buy-price: 500
+    sell-price: -1
+    slot: 6
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  pufferfish:
+    name: "Pufferfish"
+    material: PUFFERFISH
+    amount: 16
+    buy-price: 1000
+    sell-price: -1
+    slot: 7
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  glistering_melon_slice:
+    name: "Glistering Melon Slice"
+    material: GLISTERING_MELON_SLICE
+    amount: 16
+    buy-price: 1000
+    sell-price: -1
+    slot: 8
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
+  blaze_powder:
+    name: "Blaze Powder"
+    material: BLAZE_POWDER
+    amount: 1
+    buy-price: 2000
+    sell-price: -1
+    slot: 9
+    buy-enabled: true
+    sell-enabled: false
+    enabled: true
